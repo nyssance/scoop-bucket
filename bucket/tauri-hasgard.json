@@ -1,13 +1,13 @@
 {
-  "version": "0.8.4",
+  "version": "0.8.5",
   "description": "Native automation and testing bridge for Tauri 3 Wry applications",
   "homepage": "https://github.com/nyssance/tauri-hasgard",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/nyssance/tauri-hasgard/releases/download/v0.8.4/tauri-hasgard-0.8.4-x86_64-pc-windows-msvc.zip",
-      "hash": "27438a61fc3bb52805af192d9f000d911539c9926099583166551bb8f06705c5",
-      "extract_dir": "tauri-hasgard-0.8.4-x86_64-pc-windows-msvc"
+      "url": "https://github.com/nyssance/tauri-hasgard/releases/download/v0.8.5/tauri-hasgard-0.8.5-x86_64-pc-windows-msvc.zip",
+      "hash": "600eee3a8515026d16cfed7e8a0ae1588d46c5142dbf0f720e509b18f7c2cd71",
+      "extract_dir": "tauri-hasgard-0.8.5-x86_64-pc-windows-msvc"
     }
   },
   "bin": "tauri-hasgard.exe",
